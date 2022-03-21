@@ -1,0 +1,1 @@
+Welcome to the 1v1Elo Wiki! This is a simple guide of how to get things setup for your **ELO boosting** needs!
